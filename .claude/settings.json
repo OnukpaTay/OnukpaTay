@@ -1,1 +1,23 @@
-{ "enabledMcpjsonServers": ["odds-api"] }
+{
+  "enabledMcpjsonServers": [
+    "odds-api"
+  ],
+  "enabledPlugins": {
+    "impeccable@impeccable": true,
+    "claudex-loop@claudex-loop": true
+  },
+  "extraKnownMarketplaces": {
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "claudex-loop": {
+      "source": {
+        "source": "github",
+        "repo": "chaseai-yt/claudex-loop"
+      }
+    }
+  }
+}
